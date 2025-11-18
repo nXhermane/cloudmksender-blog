@@ -57,15 +57,6 @@ const Articles: CollectionConfig = {
       },
     },
     {
-      name: 'author',
-      type: 'relationship',
-      relationTo: 'authors',
-      required: true,
-      admin: {
-        position: 'sidebar',
-      },
-    },
-    {
       name: 'thumbnail',
       type: 'relationship',
       relationTo: 'media',
